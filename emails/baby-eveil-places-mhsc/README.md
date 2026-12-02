@@ -6,13 +6,16 @@ Adaptation en email de l'affiche « Cadeau aux familles » : Baby Éveil offre
 
 Même charte et même construction fluide que les emails précédents : fond crème
 #fdf6ee, orange #e2702b, vert #6fae4e, polices Poppins / Fredoka, colonnes qui
-s'empilent sur mobile sans media queries. Le logo MHSC de l'affiche n'est pas
-repris (pas d'image hébergée) ; le billet est dessiné en HTML.
+s'empilent sur mobile sans media queries. Les billets et le logo MHSC sont
+repris de l'affiche sous forme d'image.
 
 ## Fichiers
 
-- `email.html` : l'email. Toutes les images (logo, photo d'Astrid) sont
-  hébergées sur crechebabyeveil.fr : rien à importer dans Brevo.
+- `email.html` : l'email. Logo et photo d'Astrid sont hébergés sur le site.
+- `images/billets-mhsc.png` : l'image des billets, **à héberger** (médiathèque
+  WordPress du site ou bibliothèque d'images Brevo), puis remplacer
+  `src="images/billets-mhsc.png"` dans le HTML par l'URL obtenue. Sans cela,
+  le texte alternatif s'affiche à la place.
 - `apercu-desktop.png` / `apercu-mobile.png` : rendus de contrôle sans CSS.
 
 ## Intégration dans Brevo
