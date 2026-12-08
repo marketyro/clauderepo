@@ -7,7 +7,7 @@
       "city": "Annecy",
       "photo": "photos/annecy.webp",
       "photoPosition": "50% 55%",
-      "logo": "logos/annecy-blanc.webp",
+      "logo": "logos/annecy-blanc.png",
       "panel": "#2E9382",
       "panelDark": "#2E9382",
       "accent": "#8CC233"
@@ -18,7 +18,7 @@
       "city": "Bordeaux",
       "photo": "photos/bordeaux.jpg",
       "photoPosition": "45% 50%",
-      "logo": "logos/bordeaux-blanc.webp",
+      "logo": "logos/bordeaux-blanc.png",
       "panel": "#BD022E",
       "panelDark": "#8A0121",
       "accent": "#F7695E"
@@ -29,7 +29,7 @@
       "city": "Lyon",
       "photo": "photos/lyon.jpg",
       "photoPosition": "50% 50%",
-      "logo": "logos/lyon-blanc.webp",
+      "logo": "logos/lyon-blanc.png",
       "panel": "#001F98",
       "panelDark": "#00156A",
       "accent": "#576FBE"
@@ -51,7 +51,7 @@
       "city": "Toulouse",
       "photo": "photos/toulouse.webp",
       "photoPosition": "35% 50%",
-      "logo": "logos/toulouse-blanc.webp",
+      "logo": "logos/toulouse-blanc.png",
       "panel": "#F63F97",
       "panelDark": "#C9237A",
       "accent": "#8B69BB"
@@ -94,8 +94,8 @@
     {
       "id": "page-entreprise",
       "width": 1128,
-      "height": 191,
-      "scale": 2
+      "height": 188,
+      "scale": 3.723404255319149
     }
   ]
 }

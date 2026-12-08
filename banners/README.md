@@ -4,7 +4,7 @@ Une bannière par école (Annecy, Bordeaux, Lyon, Montpellier, Toulouse), au for
 
 | Fichier | Format | Taille |
 |---|---|---|
-| `output/klf-<ville>_linkedin-page-entreprise.png` | Page entreprise / école | 1128×191 (exporté en @2x : 2256×382) |
+| `output/klf-<ville>_linkedin-page-entreprise.png` | Page entreprise / école | 4200×700 (taille recommandée par LinkedIn pour les pages) |
 
 Contenu : photo de la ville + logo blanc de l'école + couleurs de sa charte + logo KLF blanc (en haut à gauche).
 Photos, logos et couleurs proviennent de klf.fr.
