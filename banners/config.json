@@ -1,0 +1,70 @@
+{
+  "_source": "Couleurs, logos et photos repris de klf.fr (pages /annecy, /bordeaux, /lyon, /montpellier, /toulouse), décembre 2026.",
+  "schools": [
+    {
+      "id": "klf-annecy",
+      "school": "Ifalpes",
+      "city": "Annecy",
+      "headline": "Apprendre le français au bord du lac d'Annecy",
+      "photo": "photos/annecy.webp",
+      "photoPosition": "50% 55%",
+      "logo": "logos/annecy-blanc.webp",
+      "panel": "#2E9382",
+      "panelDark": "#375075",
+      "accent": "#8CC233"
+    },
+    {
+      "id": "klf-bordeaux",
+      "school": "New Deal",
+      "city": "Bordeaux",
+      "headline": "Apprendre le français au cœur de Bordeaux",
+      "photo": "photos/bordeaux.jpg",
+      "photoPosition": "45% 50%",
+      "logo": "logos/bordeaux-blanc.webp",
+      "panel": "#BD022E",
+      "panelDark": "#8A0121",
+      "accent": "#F7695E"
+    },
+    {
+      "id": "klf-lyon",
+      "school": "Lyon Bleu",
+      "city": "Lyon",
+      "headline": "Apprendre le français dans la capitale de la gastronomie",
+      "photo": "photos/lyon.jpg",
+      "photoPosition": "50% 50%",
+      "logo": "logos/lyon-blanc.webp",
+      "panel": "#001F98",
+      "panelDark": "#00156A",
+      "accent": "#576FBE"
+    },
+    {
+      "id": "klf-montpellier",
+      "school": "LSF",
+      "city": "Montpellier",
+      "headline": "Apprendre le français sous le soleil de Montpellier",
+      "photo": "photos/montpellier.jpg",
+      "photoPosition": "50% 72%",
+      "logo": "logos/montpellier-blanc.png",
+      "panel": "#16173F",
+      "panelDark": "#0E0F2B",
+      "accent": "#F6BC39"
+    },
+    {
+      "id": "klf-toulouse",
+      "school": "Langue Onze",
+      "city": "Toulouse",
+      "headline": "Apprendre le français dans la Ville rose",
+      "photo": "photos/toulouse.webp",
+      "photoPosition": "35% 50%",
+      "logo": "logos/toulouse-blanc.webp",
+      "panel": "#F63F97",
+      "panelDark": "#C9237A",
+      "accent": "#8B69BB"
+    }
+  ],
+  "klfLogo": "logos/klf-blanc.png",
+  "formats": [
+    { "id": "page-entreprise", "width": 1128, "height": 191, "scale": 2 },
+    { "id": "profil", "width": 1584, "height": 396, "scale": 1 }
+  ]
+}
