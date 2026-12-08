@@ -25,7 +25,7 @@ const fonts = [
 
 // Réglages de mise en page par format (px CSS).
 const layouts = {
-  "page-entreprise": { panelLeft: 560, slant: 46, stripe: 8, padL: 30, padR: 34, logoH: 84, logoW: 330, head: 14.5, gap: 10, bar: 3, barW: 34, klfH: 40, klfM: 14 },
+  "page-entreprise": { panelLeft: 560, slant: 46, stripe: 8, padL: 20, padR: 20, logoH: 116, logoW: 420, head: 14.5, gap: 10, bar: 3, barW: 34, klfH: 40, klfM: 14 },
   profil: { panelLeft: 900, slant: 80, stripe: 12, padL: 46, padR: 64, logoH: 150, logoW: 500, head: 24, gap: 18, bar: 5, barW: 56, klfH: 74, klfM: 26 },
 };
 
@@ -44,9 +44,9 @@ html,body{width:${f.width}px;height:${f.height}px;overflow:hidden;background:${s
 .stripe,.panel{position:absolute;top:0;bottom:0;right:0;clip-path:polygon(${L.slant}px 0,100% 0,100% 100%,0 100%)}
 .stripe{left:${L.panelLeft - L.stripe}px;background:${s.accent}}
 .panel{left:${L.panelLeft}px;background:linear-gradient(135deg,${s.panel} 0%,${s.panelDark} 100%);
-  display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
-  padding:0 ${L.padR}px 0 ${L.slant + L.padL}px;gap:${L.gap}px}
-.logo{height:${L.logoH}px;max-width:${L.logoW}px;object-fit:contain;object-position:left center}
+  display:flex;flex-direction:column;justify-content:center;align-items:center;
+  padding:0 ${L.padR}px 0 ${L.slant / 2 + L.padL}px;gap:${L.gap}px}
+.logo{height:${L.logoH}px;max-width:${L.logoW}px;object-fit:contain;object-position:center}
 .bar{width:${L.barW}px;height:${L.bar}px;border-radius:${L.bar}px;background:${s.accent}}
 .head{color:#fff;font-family:Fredoka,Poppins,sans-serif;font-weight:600;font-size:${L.head}px;line-height:1.25;letter-spacing:.01em}
 .klf{position:absolute;top:${L.klfM}px;left:${L.klfM}px;height:${L.klfH}px;filter:drop-shadow(0 1px 6px rgba(0,0,0,.35))}
@@ -55,8 +55,6 @@ html,body{width:${f.width}px;height:${f.height}px;overflow:hidden;background:${s
   <div class="stripe"></div>
   <div class="panel">
     <img class="logo" src="${dataUri(s.logo)}" alt="KLF ${s.city}">
-    <div class="bar"></div>
-    <div class="head">${s.headline}</div>
   </div>
   <img class="klf" src="${dataUri(config.klfLogo)}" alt="KLF">
 </div></body></html>`;
