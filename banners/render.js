@@ -36,8 +36,9 @@ ${fonts}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:${f.width}px;height:${f.height}px;overflow:hidden;background:${s.panelDark}}
 .banner{position:relative;width:100%;height:100%;overflow:hidden;font-family:Poppins,sans-serif}
-.photo{position:absolute;inset:0 ${f.width - L.panelLeft - L.slant}px 0 0;width:auto;
-  background:url(${dataUri(s.photo)}) ${s.photoPosition}/cover no-repeat}
+.photo{position:absolute;inset:0 ${f.width - L.panelLeft - L.slant}px 0 0;width:auto;display:flex;gap:${L.stripe / 2}px;background:#fff;
+  ${s.photo ? `background:url(${dataUri(s.photo)}) ${s.photoPosition}/cover no-repeat;` : ""}}
+.tile{flex:1;height:100%}
 .photo::after{content:"";position:absolute;inset:0;
   background:radial-gradient(ellipse at 0% 0%,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 45%),
              linear-gradient(90deg,rgba(0,0,0,0) 60%,${s.panelDark}40 100%)}
@@ -51,12 +52,12 @@ html,body{width:${f.width}px;height:${f.height}px;overflow:hidden;background:${s
 .head{color:#fff;font-family:Fredoka,Poppins,sans-serif;font-weight:600;font-size:${L.head}px;line-height:1.25;letter-spacing:.01em}
 .klf{position:absolute;top:${L.klfM}px;left:${L.klfM}px;height:${L.klfH}px;filter:drop-shadow(0 1px 6px rgba(0,0,0,.35))}
 </style></head><body><div class="banner">
-  <div class="photo"></div>
+  <div class="photo">${(s.photos || []).map(([src, pos]) => `<div class="tile" style="background:url(${dataUri(src)}) ${pos}/cover no-repeat"></div>`).join("")}</div>
   <div class="stripe"></div>
   <div class="panel">
     <img class="logo" src="${dataUri(s.logo)}" alt="KLF ${s.city}">
   </div>
-  <img class="klf" src="${dataUri(config.klfLogo)}" alt="KLF">
+  ${s.hideCornerLogo ? "" : `<img class="klf" src="${dataUri(config.klfLogo)}" alt="KLF">`}
 </div></body></html>`;
 }
 

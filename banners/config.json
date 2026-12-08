@@ -55,6 +55,38 @@
       "panel": "#F63F97",
       "panelDark": "#C9237A",
       "accent": "#8B69BB"
+    },
+    {
+      "id": "klf-keep-learning-french",
+      "school": "Keep Learning French",
+      "city": "France",
+      "photos": [
+        [
+          "photos/annecy.webp",
+          "55% 55%"
+        ],
+        [
+          "photos/bordeaux.jpg",
+          "50% 50%"
+        ],
+        [
+          "photos/lyon.jpg",
+          "60% 50%"
+        ],
+        [
+          "photos/montpellier.jpg",
+          "50% 80%"
+        ],
+        [
+          "photos/toulouse.webp",
+          "30% 50%"
+        ]
+      ],
+      "logo": "logos/klf-blanc.png",
+      "hideCornerLogo": true,
+      "panel": "#243391",
+      "panelDark": "#243391",
+      "accent": "#E94D80"
     }
   ],
   "klfLogo": "logos/klf-blanc.png",
