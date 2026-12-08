@@ -5,7 +5,7 @@
       "id": "klf-annecy",
       "school": "Ifalpes",
       "city": "Annecy",
-      "headline": "Apprendre le français au bord du lac d'Annecy",
+      "headline": "Le français grandeur nature, entre lac et montagnes",
       "photo": "photos/annecy.webp",
       "photoPosition": "50% 55%",
       "logo": "logos/annecy-blanc.webp",
@@ -17,7 +17,7 @@
       "id": "klf-bordeaux",
       "school": "New Deal",
       "city": "Bordeaux",
-      "headline": "Apprendre le français au cœur de Bordeaux",
+      "headline": "Le français se savoure à Bordeaux",
       "photo": "photos/bordeaux.jpg",
       "photoPosition": "45% 50%",
       "logo": "logos/bordeaux-blanc.webp",
@@ -29,7 +29,7 @@
       "id": "klf-lyon",
       "school": "Lyon Bleu",
       "city": "Lyon",
-      "headline": "Apprendre le français dans la capitale de la gastronomie",
+      "headline": "Le français version gourmande, au cœur de Lyon",
       "photo": "photos/lyon.jpg",
       "photoPosition": "50% 50%",
       "logo": "logos/lyon-blanc.webp",
@@ -41,7 +41,7 @@
       "id": "klf-montpellier",
       "school": "LSF",
       "city": "Montpellier",
-      "headline": "Apprendre le français sous le soleil de Montpellier",
+      "headline": "Le français en plein soleil, à Montpellier",
       "photo": "photos/montpellier.jpg",
       "photoPosition": "50% 72%",
       "logo": "logos/montpellier-blanc.png",
@@ -53,7 +53,7 @@
       "id": "klf-toulouse",
       "school": "Langue Onze",
       "city": "Toulouse",
-      "headline": "Apprendre le français dans la Ville rose",
+      "headline": "Le français prend des couleurs dans la Ville rose",
       "photo": "photos/toulouse.webp",
       "photoPosition": "35% 50%",
       "logo": "logos/toulouse-blanc.webp",
@@ -69,12 +69,6 @@
       "width": 1128,
       "height": 191,
       "scale": 2
-    },
-    {
-      "id": "profil",
-      "width": 1584,
-      "height": 396,
-      "scale": 1
     }
   ]
 }
