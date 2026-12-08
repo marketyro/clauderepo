@@ -10,7 +10,7 @@
       "photoPosition": "50% 55%",
       "logo": "logos/annecy-blanc.webp",
       "panel": "#2E9382",
-      "panelDark": "#375075",
+      "panelDark": "#2E9382",
       "accent": "#8CC233"
     },
     {
@@ -45,9 +45,9 @@
       "photo": "photos/montpellier.jpg",
       "photoPosition": "50% 72%",
       "logo": "logos/montpellier-blanc.png",
-      "panel": "#16173F",
-      "panelDark": "#0E0F2B",
-      "accent": "#F6BC39"
+      "panel": "#F6BC39",
+      "panelDark": "#F6BC39",
+      "accent": "#FFFFFF"
     },
     {
       "id": "klf-toulouse",
@@ -64,7 +64,17 @@
   ],
   "klfLogo": "logos/klf-blanc.png",
   "formats": [
-    { "id": "page-entreprise", "width": 1128, "height": 191, "scale": 2 },
-    { "id": "profil", "width": 1584, "height": 396, "scale": 1 }
+    {
+      "id": "page-entreprise",
+      "width": 1128,
+      "height": 191,
+      "scale": 2
+    },
+    {
+      "id": "profil",
+      "width": 1584,
+      "height": 396,
+      "scale": 1
+    }
   ]
 }

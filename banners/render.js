@@ -40,7 +40,7 @@ html,body{width:${f.width}px;height:${f.height}px;overflow:hidden;background:${s
   background:url(${dataUri(s.photo)}) ${s.photoPosition}/cover no-repeat}
 .photo::after{content:"";position:absolute;inset:0;
   background:radial-gradient(ellipse at 0% 0%,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 45%),
-             linear-gradient(90deg,rgba(0,0,0,0) 60%,${s.panelDark}55 100%)}
+             linear-gradient(90deg,rgba(0,0,0,0) 60%,${s.panelDark}40 100%)}
 .stripe,.panel{position:absolute;top:0;bottom:0;right:0;clip-path:polygon(${L.slant}px 0,100% 0,100% 100%,0 100%)}
 .stripe{left:${L.panelLeft - L.stripe}px;background:${s.accent}}
 .panel{left:${L.panelLeft}px;background:linear-gradient(135deg,${s.panel} 0%,${s.panelDark} 100%);
