@@ -45,3 +45,12 @@ node build.js grabels    # seulement ceux dont le nom contient « grabels »
 Textes, dimensions et noms de crèches se changent en tête de `build.js`
 (tableau `BANDEROLES`). Nécessite Node et Playwright (Chromium) ; les polices
 sont chargées depuis Google Fonts au moment de la génération.
+
+## Variante sans photo
+
+Même message, sans la photo : le QR code, le numéro de téléphone et le site sont agrandis.
+Fichiers dans `sortie-sans-photo/` (PDF taille réelle) et aperçus dans `apercus-sans-photo/`, suffixe `_sans-photo`.
+
+```bash
+node build.js --sans-photo
+```
