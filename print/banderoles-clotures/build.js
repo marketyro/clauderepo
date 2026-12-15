@@ -47,7 +47,7 @@ function htmlCloture(b) {
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
 <style>${css(u, W, H)}
-  .wrap { position:absolute; inset:0; padding:${m}; display:grid; grid-template-columns: calc(${u}*60) 1fr auto; column-gap:calc(${u}*6); align-items:center; }
+  .wrap { position:absolute; inset:0; padding:${m}; display:grid; grid-template-columns: calc(${u}*56) 1fr auto; column-gap:calc(${u}*6); align-items:center; }
   .logo { width:100%; display:block; }
   .pill { font-size:calc(${u}*3.3); padding:calc(${u}*1.3) calc(${u}*3); white-space:nowrap; }
   .head { font-size:calc(${u}*8.6); line-height:1.1; padding:calc(${u}*1.6) calc(${u}*3.4); margin-top:calc(${u}*2.6); }
@@ -68,7 +68,7 @@ function htmlCloture(b) {
   <div class="blob" style="width:calc(${u}*52);height:calc(${u}*52);right:calc(${u}*-18);top:calc(${u}*-26);background:#fbe6d6"></div>
   <div class="ring" style="width:calc(${u}*40);height:calc(${u}*40);right:calc(${u}*-18);bottom:calc(${u}*-26)"></div>
   <div class="wrap z">
-    <div><img class="logo" src="${A}/logo-baby-eveil.png" alt="Baby Éveil"></div>
+    <div><img class="logo" src="${A}/logo-baby-eveil-empile.png" alt="Baby Éveil"></div>
     <div>
       <span class="pill">Micro-crèche Baby Éveil · ${b.creche}</span><br>
       <span class="head pop">Rejoignez les crèches Baby&nbsp;Éveil&nbsp;!</span>
@@ -96,21 +96,21 @@ function htmlClotureCompact(b) {
   return `<!doctype html><html lang="fr"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
 <style>${css(u, W, H)}
-  .wrap { position:absolute; inset:0; padding:${m}; display:grid; grid-template-columns: 1fr auto; column-gap:calc(${u}*6); align-items:center; }
-  .logo { width:calc(${u}*62); display:block; margin-bottom:calc(${u}*4); }
-  .pill { font-size:calc(${u}*3.3); padding:calc(${u}*1.3) calc(${u}*3); white-space:nowrap; }
-  .head { font-size:calc(${u}*8.2); line-height:1.1; padding:calc(${u}*1.6) calc(${u}*3.2); margin-top:calc(${u}*2.4); }
-  .pt { margin-top:calc(${u}*3); gap:calc(${u}*2.2); }
-  .ico { width:calc(${u}*8.2); height:calc(${u}*8.2); }
-  .pt p { margin:0; font-size:calc(${u}*4.4); line-height:1.2; font-weight:500; color:#2f2f2f; }
+  .wrap { position:absolute; inset:0; padding:${m}; display:grid; grid-template-columns: calc(${u}*46) minmax(0,1fr) auto; column-gap:calc(${u}*5); align-items:center; }
+  .logo { width:100%; display:block; }
+  .pill { font-size:calc(${u}*2.8); padding:calc(${u}*1.1) calc(${u}*2.4); white-space:nowrap; }
+  .head { font-size:calc(${u}*6.8); line-height:1.1; padding:calc(${u}*1.4) calc(${u}*2.8); margin-top:calc(${u}*2.2); }
+  .pt { margin-top:calc(${u}*2.6); gap:calc(${u}*2); }
+  .ico { width:calc(${u}*7.4); height:calc(${u}*7.4); }
+  .pt p { margin:0; font-size:calc(${u}*4); line-height:1.2; font-weight:500; color:#2f2f2f; }
   .pt p b { font-family:'Poppins',sans-serif; font-weight:800; }
   .right { display:flex; flex-direction:column; align-items:center; gap:calc(${u}*4); }
-  .photo { width:calc(${u}*66); height:calc(${u}*46); transform:rotate(-2deg); }
+  .photo { width:calc(${u}*56); height:calc(${u}*42); transform:rotate(-2deg); }
   .qrrow { display:flex; align-items:center; gap:calc(${u}*3); }
-  .qrbox { width:calc(${u}*27); padding:calc(${u}*1.7); flex:0 0 auto; }
-  .bcol { display:flex; flex-direction:column; gap:calc(${u}*1.5); align-items:flex-start; }
-  .scan { font-family:'Poppins',sans-serif; font-weight:800; font-size:calc(${u}*3.3); line-height:1.15; color:#c25a17; width:calc(${u}*36); }
-  .phone { font-family:'Poppins',sans-serif; font-weight:800; font-size:calc(${u}*4.3); padding:calc(${u}*1.1) calc(${u}*2.6); gap:calc(${u}*1.3); white-space:nowrap; }
+  .qrbox { width:calc(${u}*24); padding:calc(${u}*1.5); flex:0 0 auto; }
+  .bcol { display:flex; flex-direction:column; gap:calc(${u}*1.4); align-items:flex-start; }
+  .scan { font-family:'Poppins',sans-serif; font-weight:800; font-size:calc(${u}*3); line-height:1.15; color:#c25a17; width:calc(${u}*30); }
+  .phone { font-family:'Poppins',sans-serif; font-weight:800; font-size:calc(${u}*3.8); padding:calc(${u}*1) calc(${u}*2.3); gap:calc(${u}*1.2); white-space:nowrap; }
   .phone svg { width:calc(${u}*3.8); height:calc(${u}*3.8); }
   .site { font-weight:600; font-size:calc(${u}*3.4); color:#4f8a32; }
 </style></head><body>
@@ -118,9 +118,9 @@ function htmlClotureCompact(b) {
   <div class="blob" style="width:calc(${u}*48);height:calc(${u}*48);right:calc(${u}*-20);top:calc(${u}*-26);background:#fbe6d6"></div>
   <div class="ring" style="width:calc(${u}*34);height:calc(${u}*34);right:calc(${u}*-14);bottom:calc(${u}*-18)"></div>
   <div class="wrap z">
+    <div><img class="logo" src="${A}/logo-baby-eveil-empile.png" alt="Baby Éveil"></div>
     <div>
-      <img class="logo" src="${A}/logo-baby-eveil.png" alt="Baby Éveil">
-      <span class="pill">Micro-crèche Baby Éveil · ${b.creche}</span><br>
+      <span class="pill">Micro-crèche · ${b.creche}</span><br>
       <span class="head pop">Rejoignez les crèches Baby&nbsp;Éveil&nbsp;!</span>
       <div class="pt"><div class="ico" style="background:#e2702b">${ICON_FAMILLE}</div><p><b>Le 1<sup>er</sup> partenaire des familles</b> du Languedoc</p></div>
       <div class="pt"><div class="ico" style="background:#6fae4e">${ICON_ENTREPRISE}</div><p><b>Le 1<sup>er</sup> partenaire des entreprises</b> pour accueillir les enfants de leurs salariés</p></div>
@@ -149,14 +149,14 @@ function htmlPortillon(b) {
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Poppins:wght@700;800&display=swap" rel="stylesheet">
 <style>${css(u, W, H)}
   .wrap { position:absolute; inset:0; padding:${m}; display:flex; flex-direction:column; align-items:center; justify-content:space-between; text-align:center; }
-  .logo { width:calc(${u}*54); display:block; }
-  .pill { font-size:calc(${u}*3); padding:calc(${u}*1.2) calc(${u}*2.8); white-space:nowrap; }
-  .head { font-size:calc(${u}*6.6); line-height:1.1; padding:calc(${u}*1.4) calc(${u}*2.8); margin-top:calc(${u}*2.2); }
-  .photo { width:calc(${u}*68); height:calc(${u}*38); transform:rotate(-2deg); margin:calc(${u}*1) 0; }
+  .logo { width:calc(${u}*36); display:block; }
+  .pill { font-size:calc(${u}*2.8); padding:calc(${u}*1) calc(${u}*2.4); white-space:nowrap; }
+  .head { font-size:calc(${u}*5.6); line-height:1.1; padding:calc(${u}*1.2) calc(${u}*2.4); margin-top:calc(${u}*1.6); }
+  .photo { width:calc(${u}*58); height:calc(${u}*28); transform:rotate(-2deg); margin:calc(${u}*0.5) 0; }
   .pts { width:100%; text-align:left; }
-  .pt { margin-top:calc(${u}*2); gap:calc(${u}*2); }
-  .ico { width:calc(${u}*7); height:calc(${u}*7); }
-  .pt p { margin:0; font-size:calc(${u}*3.6); line-height:1.2; font-weight:500; color:#2f2f2f; }
+  .pt { margin-top:calc(${u}*1.6); gap:calc(${u}*1.8); }
+  .ico { width:calc(${u}*6.4); height:calc(${u}*6.4); }
+  .pt p { margin:0; font-size:calc(${u}*3.4); line-height:1.2; font-weight:500; color:#2f2f2f; }
   .pt p b { font-family:'Poppins',sans-serif; font-weight:800; }
   .bottom { display:flex; align-items:center; gap:calc(${u}*3.5); width:100%; }
   .qrbox { width:calc(${u}*27); padding:calc(${u}*1.7); flex:0 0 auto; }
@@ -170,7 +170,7 @@ function htmlPortillon(b) {
   <div class="blob" style="width:calc(${u}*46);height:calc(${u}*46);right:calc(${u}*-22);top:calc(${u}*-18);background:#fbe6d6"></div>
   <div class="ring" style="width:calc(${u}*30);height:calc(${u}*30);right:calc(${u}*-14);top:calc(${u}*52)"></div>
   <div class="wrap z">
-    <img class="logo" src="${A}/logo-baby-eveil.png" alt="Baby Éveil">
+    <img class="logo" src="${A}/logo-baby-eveil-empile.png" alt="Baby Éveil">
     <div>
       <span class="pill">Micro-crèche · ${b.creche}</span><br>
       <span class="head pop">Rejoignez les crèches Baby&nbsp;Éveil&nbsp;!</span>
