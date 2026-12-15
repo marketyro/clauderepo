@@ -71,7 +71,7 @@ function htmlCloture(b) {
     <div><img class="logo" src="${A}/logo-baby-eveil.png" alt="Baby Éveil"></div>
     <div>
       <span class="pill">Micro-crèche Baby Éveil · ${b.creche}</span><br>
-      <span class="head pop">Une place en crèche pour votre enfant&nbsp;?</span>
+      <span class="head pop">Rejoignez les crèches Baby&nbsp;Éveil&nbsp;!</span>
       <div class="pt"><div class="ico" style="background:#e2702b">${ICON_FAMILLE}</div><p><b>Le 1<sup>er</sup> partenaire des familles</b> du Languedoc</p></div>
       <div class="pt"><div class="ico" style="background:#6fae4e">${ICON_ENTREPRISE}</div><p><b>Le 1<sup>er</sup> partenaire des entreprises</b> pour accueillir les enfants de leurs salariés</p></div>
     </div>
@@ -121,7 +121,7 @@ function htmlClotureCompact(b) {
     <div>
       <img class="logo" src="${A}/logo-baby-eveil.png" alt="Baby Éveil">
       <span class="pill">Micro-crèche Baby Éveil · ${b.creche}</span><br>
-      <span class="head pop">Une place en crèche pour votre enfant&nbsp;?</span>
+      <span class="head pop">Rejoignez les crèches Baby&nbsp;Éveil&nbsp;!</span>
       <div class="pt"><div class="ico" style="background:#e2702b">${ICON_FAMILLE}</div><p><b>Le 1<sup>er</sup> partenaire des familles</b> du Languedoc</p></div>
       <div class="pt"><div class="ico" style="background:#6fae4e">${ICON_ENTREPRISE}</div><p><b>Le 1<sup>er</sup> partenaire des entreprises</b> pour accueillir les enfants de leurs salariés</p></div>
     </div>
@@ -173,7 +173,7 @@ function htmlPortillon(b) {
     <img class="logo" src="${A}/logo-baby-eveil.png" alt="Baby Éveil">
     <div>
       <span class="pill">Micro-crèche · ${b.creche}</span><br>
-      <span class="head pop">Une place en crèche pour votre enfant&nbsp;?</span>
+      <span class="head pop">Rejoignez les crèches Baby&nbsp;Éveil&nbsp;!</span>
     </div>
     <img class="photo" src="${A}/photo-bebe.jpg" alt="">
     <div class="pts">
